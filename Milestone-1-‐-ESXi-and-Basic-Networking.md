@@ -1,6 +1,8 @@
-### Initial Setup
+## Initial Setup
 
 ### Installing esxi
+
+## Deliverables
 
 ### Deliverable 1 Screenshot showing successful login to your ESXi host with IP in screenshot
 
