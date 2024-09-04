@@ -1,3 +1,7 @@
+### Initial Setup
+
+### Installing esxi
+
 ### Deliverable 1 Screenshot showing successful login to your ESXi host with IP in screenshot
 
 ![image](https://github.com/user-attachments/assets/7d828012-2914-4984-b4c8-c2392b64057c)
