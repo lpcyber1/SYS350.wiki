@@ -1,6 +1,7 @@
 ## Initial Setup
 
 ### Installing esxi
+* 
 
 ## Deliverables
 
