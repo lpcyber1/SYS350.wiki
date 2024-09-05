@@ -47,8 +47,12 @@
 ![image](https://github.com/user-attachments/assets/240ef4a1-1d24-434a-93bf-4cbd2cc00ace)
 
 ## Base VM + Xubuntu and pFsense Setup
+### Base VMs
+* For xubuntu: Create a VM using the xubuntu iso with 1 network adapter on 350-internal, do a minimal install, add a basic user. Poweroff, remove cdrom, snapshot named "Base". Specs: 5 gb ram, 2 cpu, 30 gb storage thin provisioned. 
+* For pfsense: Create a VM using the pfsense iso with 2 network adapters, 1 on VM Network and 1 on 350-internal. Clear any addresses given and make sure no dhcp, poweroff, disconnect cdrom, snapshot named "Base". Specs: 2 gb ram, 1 cpu, 8 gb storage thin provisioned.
+### Xubuntu Setup
 
-* For xubuntu: Create a VM using the xubuntu iso, do a minimal install, add a basic user. Specs: 
+### pfSense Setup
 
 ## Deliverables
 * Deliverable 1 Screenshot showing successful login to your ESXi host with IP in screenshot
