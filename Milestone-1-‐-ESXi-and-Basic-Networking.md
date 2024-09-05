@@ -26,8 +26,30 @@
 
 ![image](https://github.com/user-attachments/assets/cb6ba920-6c7b-44a7-ad5d-306bda9e0e25)
 
+* Now you are able to browse to vSphere with the IP for your server and sign in with the root credentials you set
+![image](https://github.com/user-attachments/assets/0f6c623e-6487-417c-b635-43c40703feb3)
 
-### 
+### vSphere Setup
+* My supermicro only has 1 SSD so I renamed it to `datastore1-super27`
+
+![image](https://github.com/user-attachments/assets/80381af0-e5b3-48f4-9069-a9ee4a6e9644)
+
+* I was able to upload the pfsense and xubuntu iso files to this ssd into the `ISOs` folder from the Cyber-Share network storage.
+
+![image](https://github.com/user-attachments/assets/4d221875-2ec8-4199-86d6-8e66e2679796)
+
+* Next is creating a Virtual Switch and a Port Group. Select `Add standard virtual switch` in the network menu. Remove the uplink option and name it `350-internal`
+
+![image](https://github.com/user-attachments/assets/c70aaa7e-4cb8-42a6-b704-2d89e9ed669a)
+
+* Do the same for a port group with `Add port group` with the following options making sure the Virtual switch is the one we just made
+
+![image](https://github.com/user-attachments/assets/240ef4a1-1d24-434a-93bf-4cbd2cc00ace)
+
+## Base VM + Xubuntu and pFsense Setup
+
+* For xubuntu: Create a VM using the xubuntu iso, do a minimal install, add a basic user. Specs: 
+
 ## Deliverables
 * Deliverable 1 Screenshot showing successful login to your ESXi host with IP in screenshot
 
