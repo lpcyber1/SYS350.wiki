@@ -84,5 +84,5 @@
 
 ![image](https://github.com/user-attachments/assets/b7c22b75-47ea-4b21-ba7b-3b6a3e0069ba)
 
-### Reflection
+## Reflection
 This was a good lab for me as I had installed ESXi previously but not as hands on. I do wish my first supermicro's processor didn't give out on me after having the lab practically complete, it is what it is. As far as setting up base VMs I have also done that previously but in vCenter not vSphere so this was slightly different. One big problem I had was when my first supermicro died, I was trying to install ESXi to another and for some reason it was being a pain on detecting the usb. One of the usb I plugged in had windows server on it too. But after awhile I got it installed and got majority of my progress back during class time. 
