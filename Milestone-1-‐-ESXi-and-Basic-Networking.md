@@ -51,14 +51,35 @@
 * For xubuntu: Create a VM using the xubuntu iso with 1 network adapter on 350-internal, do a minimal install, add a basic user. Poweroff, remove cdrom, snapshot named "Base". Specs: 5 gb ram, 2 cpu, 30 gb storage thin provisioned. 
 * For pfsense: Create a VM using the pfsense iso with 2 network adapters, 1 on VM Network and 1 on 350-internal. Clear any addresses given and make sure no dhcp, poweroff, disconnect cdrom, snapshot named "Base". Specs: 2 gb ram, 1 cpu, 8 gb storage thin provisioned.
 ### Xubuntu Setup
+* Sign into the user you added, look up at the right corner and select `Edit Connections...` then double click on `Wired connection 1`
+
+![image](https://github.com/user-attachments/assets/82442ba0-65ed-4c80-8e26-f74c0bfc078f)
+
+* Click on `IPv4 Settings` and make the method `Manual` to set your address options to the following
+
+![image](https://github.com/user-attachments/assets/4e2c9aa3-dabd-4e62-bf60-2a32f5ee744b)
 
 ### pfSense Setup
+* Turn your pfSense vm on to the menu it has, select option 1 to assign interfaces to make sure vmx0 is WAN (VM Network) and vmx1 is LAN (350-internal)
+* Next select option 2 to set interface addresses, first do vmx0 and set it to the address provided with a /24 subnet. Also set the WAN upstream gateway to 192.168.3.250, no dhcp on WAN, no revert to http. Select option 2 again, select vmx1, set the address 10.0.17.2/24, no upstream, no dhcp on LAN, no revert to http
+* Interfaces should be this now 
 
+![image](https://github.com/user-attachments/assets/0292aba9-aee1-4bc6-bea4-b6575ce173f9)
+
+* Next head over to your xubuntu VM and browse to 10.0.17.2 and sign in with the default pfSense credentials. Go through the pfSense setup wizard where you; set the hostname to pfX as X being you supermicro number, domain yourname.local, dns server 1.1.1.1, uncheck unblock RFC1918 private networks, and set admin password
 ## Deliverables
 * Deliverable 1 Screenshot showing successful login to your ESXi host with IP in screenshot
 
+![image](https://github.com/user-attachments/assets/5f81c717-9178-4566-9e15-6b952fcbc1fb)
+
 * Deliverable 2 Screenshot showing your two datastores, where the second one has a directory of two iso files
+
+![image](https://github.com/user-attachments/assets/dca7ec2f-8750-4cb8-9966-1aca2ae5d28a)
 
 * Deliverable 3 Screenshot showing your virtual switch and associated port group
 
+![image](https://github.com/user-attachments/assets/e2006f4b-6bfc-4b36-8a28-b245b3544001)
+
 * Deliverable 4 Screenshot from your mgmt1 box showing your 10.0.17.0/24 address as well as your successful ping to an internet host
+
+![image](https://github.com/user-attachments/assets/b7c22b75-47ea-4b21-ba7b-3b6a3e0069ba)
