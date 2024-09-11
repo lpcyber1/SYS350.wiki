@@ -8,7 +8,11 @@
 
 ![image](https://github.com/user-attachments/assets/16fed19e-ac51-47cc-877b-d6660e05312e)
 
-* Once the Windows Server ISO upload is done, create a new VM called `DC1-yourname` on `VM Network` 
+* Once the Windows Server ISO upload is done, create a new VM called `DC1-yourname` on `VM Network` for now. Give it 2 CPUs and 6-8 gb of ram (I went with 8 to be safe), leave the storage the default but make sure it is thin provisioned
+
+![image](https://github.com/user-attachments/assets/b1bb2535-3884-441a-9c0d-bb656d8ec629)
+
+* 
 
 
 ## DC1-350
