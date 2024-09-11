@@ -1,6 +1,19 @@
 # Setup
-## Add Server 19 and VCSA ISOs to DataStore 2
+## Add Server 19 and VCSA ISOs to DataStore 2 and make base for Windows Server 2019
+* On your workstation, browse to the Cyber-Share drive then navigate to X:\ISOs\F24\SYS-350 and find the vCenter and Windows Server ISOs to download (`VMware-VCSA` and `SERVER_EVAL`)
+
+![image](https://github.com/user-attachments/assets/5d3d5c73-1ba3-4c8a-af21-a8c2c3d687f7)
+
+* Just like before, upload those to your vSphere's datastore with the datastore browser using the `upload` option
+
+![image](https://github.com/user-attachments/assets/16fed19e-ac51-47cc-877b-d6660e05312e)
+
+* Once the Windows Server ISO upload is done, create a new VM called `DC1-yourname` on `VM Network` 
+
+
 ## DC1-350
+
+## vCenter Installation
 
 # Deliverables
 Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
