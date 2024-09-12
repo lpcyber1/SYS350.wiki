@@ -36,8 +36,29 @@
 
 ![image](https://github.com/user-attachments/assets/0a896303-da9b-4722-bd11-ea3c313d1e86)
 
-* 
+* After the install finishes, you will get a notification in Server Manager about post installation configuration to promote your DC to a domain controller. Select it and it will bring up the menu for creating your domain. 
 
+![image](https://github.com/user-attachments/assets/11d1c1c9-96c7-4c82-a607-a521c5a75019)
+
+**Not my [pictures](https://medium.com/@yasithkumara/how-to-create-a-domain-and-a-domain-controller-in-a-windows-server-2019-virtual-machine-e70587e2fbe2) for these few parts as I'm documenting this after the fact**
+
+![image](https://github.com/user-attachments/assets/5cd595b8-cdac-45fb-9bb8-50614b5c3f28)
+
+* Set the DSRM password and continue with the defaults 
+
+![image](https://github.com/user-attachments/assets/cffa8eba-5b7f-486e-b9e6-11ac61f62c1b)
+
+![image](https://github.com/user-attachments/assets/31970ea2-dd5a-4a4b-a02b-557aa12e0fb9)
+
+![image](https://github.com/user-attachments/assets/829a6e35-d0d4-47cf-bf17-896a5c98a9eb)
+
+* Create your domain admin account named `yourname-adm` and add it to the groups; `Domain Admins` and `Enterprise Admins`. 
+
+![image](https://github.com/user-attachments/assets/684ff038-bb6a-4d4c-9893-231830adfae7)
+
+* Then move on to making A and PTR records for the following
+
+![image](https://github.com/user-attachments/assets/341dc4eb-b032-42f4-9e01-25c0bda645d5)
 
 ## vCenter Installation
 
