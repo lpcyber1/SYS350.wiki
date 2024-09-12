@@ -12,10 +12,20 @@
 
 ![image](https://github.com/user-attachments/assets/b1bb2535-3884-441a-9c0d-bb656d8ec629)
 
-* 
-
-
 ## DC1-350
+
+* Power on DC1 and once you get to the screen asking you for an administrator password, press the keys `ctrl` + `shift` + `F3` to enter audit mode. Once the VM has restarted move the sysprep window to the side, open up powershell and run `sconfig` to get to this menu
+
+![image](https://github.com/user-attachments/assets/340fe1cd-1661-47f8-89d3-ad0943961bad)
+
+* First, head to updates using the 6th option. Now you can do recommended or all updates, I press `A` for all to be safe and wait for those to install and for DC1 to restart
+
+![image](https://github.com/user-attachments/assets/acc0df71-5c32-409d-96f4-7424270eb572)
+
+* Set updates to manual, set the time zone to Eastern Standard Time. Next step is to install VMWare tools (It bugged out on me everytime). So we'll install SSH now using the `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0` command. Bring the sysprep tab up and run it so your VM shuts off when it is done. After fully powering it off set its network to `350-internal` and change CDROM to Host Device. Take snapshot named `Base`
+
+* Power the VM back on and set the Administrator password
+
 
 ## vCenter Installation
 
