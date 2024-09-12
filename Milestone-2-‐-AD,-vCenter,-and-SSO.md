@@ -62,6 +62,66 @@
 
 ## vCenter Installation
 
+* Head over to MGMT1 and set your DNS server to 10.0.17.4 and search `yourname.local`
+
+![image](https://github.com/user-attachments/assets/a83be26e-3aca-4f8c-b0f0-5a1eff57d0f7)
+
+* Make sure your ESXi host is using the time server `pool.ntp.org`, then mount the VCSA and connect CDROM
+
+![image](https://github.com/user-attachments/assets/d233a9f5-f85b-486b-b5f4-90e9e7a6691d)
+
+* Open the console for your VM, and run the vCenter installer with `cd /media/yourname/VMware\ VCSA/vcsa-ui-installer/lin64/` and `./installer`
+
+![image](https://github.com/user-attachments/assets/486cd7df-ab40-4b93-b96a-85eea951bb18)
+
+![image](https://github.com/user-attachments/assets/ee4150ce-5320-4539-b863-1da1e985cb8d)
+
+* This will bring up Stage 1 of the vCenter install
+
+![image](https://github.com/user-attachments/assets/74519440-f23f-4f62-992a-15497dedf3be)
+
+* Continue with the Stage 1 install as follows entering the ESXi IP and your ESXi root password
+
+![image](https://github.com/user-attachments/assets/40862ee3-8c58-461d-894d-c9477c312937)
+
+* Set the VM name for your vcenter server and set its root password
+
+![image](https://github.com/user-attachments/assets/98fc248b-7519-42b6-a873-708ff1e96b21)
+
+* Set `Deployment size` to `Small` and hit next
+
+![image](https://github.com/user-attachments/assets/c6e527de-369e-4fc0-b71e-562edc71e1d9)
+
+* Select your datastore and enable thin disk mode!
+
+![image](https://github.com/user-attachments/assets/8dcba70a-dad8-4449-93bd-ecb36ef6b7a0)
+
+* Configure your network settings
+
+![image](https://github.com/user-attachments/assets/dda61896-1fb3-42f9-8790-5a69db7de85e)
+
+* Hit next and complete to complete Stage 1 of the vCenter deployment 
+
+![image](https://github.com/user-attachments/assets/9a7763d3-fef1-4609-8c4c-ad0e6b02e97d)
+
+* Now we are able to browse to our vCenter server using the url its new VM tells you, but we made A records so browse to `vcenter.yourname.local` and sign in with your `administrator@vsphere.local` account **If you haven't already add a :5480 to your url to browse to the management console for vcenter** You need to make sure that your domain controller, ESXi host, and vCenter server are all using the same time server. 
+
+![image](https://github.com/user-attachments/assets/cdd6121b-5857-4178-81ff-f2de8857713b)
+
+* Go over to the regular vcenter console, right-click vcenter.yourname.local to bring up the options and select `New Datacenter` and name it `SYS350`
+
+![image](https://github.com/user-attachments/assets/f501e06b-4467-45fb-82a7-42e3dd1a0a1d)
+
+* Right click your new datacenter and select `Add Host` then enter the IP or hostname of your ESXi. It will prompt your for where to store your VMs and just put them under your hosts folder
+
+![image](https://github.com/user-attachments/assets/f80c35b7-8749-472f-b571-c8220c047626)
+
+
+
+
+
+
+
 # Deliverables
 Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
 
