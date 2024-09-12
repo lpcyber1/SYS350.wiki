@@ -138,8 +138,25 @@
 
 ![image](https://github.com/user-attachments/assets/9c84baa0-076b-40b7-ac7d-b78d9e7ed759)
 
-* Once it is successfully domain joined, you will need to restart your vCenter server. I opened up the VM and restarted it from there. It takes about 
+* Once it is successfully domain joined, you will need to restart your vCenter server. I opened up the VM and restarted it from there by signing in with my root password after hitting `F12`
 
+![Screenshot 2024-09-11 221421](https://github.com/user-attachments/assets/82e71900-6df6-4c7b-9c76-c58845825134)
+
+* After signing in hit `F11` to restart. It takes awhile for the web appliance to come back up. 
+
+![image](https://github.com/user-attachments/assets/7b8687e2-b2bc-4018-843e-b0696e419066)
+
+* Once it is completely restarted, we can sign into vcenter with our admin account (Don't forget to add your domain admin account to the vsphere administrator group)
+
+![image](https://github.com/user-attachments/assets/dfa87eac-fb42-4618-abdb-c0ebaa670e43)
+
+![image](https://github.com/user-attachments/assets/e7f0d963-ac04-4743-b245-eac4b353ace0)
+
+![image](https://github.com/user-attachments/assets/79fb64ae-0962-4fbd-8bd6-02ef6705205c)
+
+* Milestone 2 should be complete after this
+
+![image](https://github.com/user-attachments/assets/fcf30153-f288-4a67-b4b0-cb0d8f969895)
 
 # Deliverables
 Deliverable 1.  SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With your session show the logged in user, their primary ad groups, and the A records for your primary zone similar to the screenshot below
