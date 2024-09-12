@@ -104,6 +104,20 @@
 
 ![image](https://github.com/user-attachments/assets/9a7763d3-fef1-4609-8c4c-ad0e6b02e97d)
 
+* For Stage 2, it will ask you to synchronize time with a server. (Again the following [images](https://masteringvmware.com/how-to-install-vcenter-server-8-step-by-step/) aren't mine as this is after the fact) We are using `pool.ntp.org`
+
+![image](https://github.com/user-attachments/assets/e03a2880-fb9d-4d32-a230-73b472fa1767)
+
+* Set your vsphere.local sso name and administrator password as we are not domain joining quite yet 
+
+![image](https://github.com/user-attachments/assets/20391295-151f-4859-8363-bd233327c80a)
+
+* Do not join CEIP and hit next. Then select finish, this will complete Stage 2 and finish the vcenter server install (it will take forever to complete)
+
+![image](https://github.com/user-attachments/assets/2d8c4873-6c96-4640-8af0-5b4b71eb54db)
+
+![image](https://github.com/user-attachments/assets/4bef1db3-0fd5-45ad-8a09-e048e96fba1e)
+
 * Now we are able to browse to our vCenter server using the url its new VM tells you, but we made A records so browse to `vcenter.yourname.local` and sign in with your `administrator@vsphere.local` account **If you haven't already add a :5480 to your url to browse to the management console for vcenter** You need to make sure that your domain controller, ESXi host, and vCenter server are all using the same time server. 
 
 ![image](https://github.com/user-attachments/assets/cdd6121b-5857-4178-81ff-f2de8857713b)
@@ -116,10 +130,15 @@
 
 ![image](https://github.com/user-attachments/assets/f80c35b7-8749-472f-b571-c8220c047626)
 
+* Finally, we are going to domain join our vcenter server. Head to `Administration` then `Single Sign On` to `Configuration`. Select the drop-down menu as shown to bring up `Active Directory Domain`
 
+![image](https://github.com/user-attachments/assets/2fd6f23f-bf56-43b3-90d1-bf4c3ba1a8e2)
 
+* Select `JOIN AD` then enter your domain admin creds 
 
+![image](https://github.com/user-attachments/assets/9c84baa0-076b-40b7-ac7d-b78d9e7ed759)
 
+* Once it is successfully domain joined, you will need to restart your vCenter server. I opened up the VM and restarted it from there. It takes about 
 
 
 # Deliverables
