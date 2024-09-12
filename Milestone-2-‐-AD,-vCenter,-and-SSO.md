@@ -22,9 +22,21 @@
 
 ![image](https://github.com/user-attachments/assets/acc0df71-5c32-409d-96f4-7424270eb572)
 
-* Set updates to manual, set the time zone to Eastern Standard Time. Next step is to install VMWare tools (It bugged out on me everytime). So we'll install SSH now using the `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0` command. Bring the sysprep tab up and run it so your VM shuts off when it is done. After fully powering it off set its network to `350-internal` and change CDROM to Host Device. Take snapshot named `Base`
+* Set updates to manual, set the time zone to Eastern Standard Time, set hostname to `DC1-yourname`. Next step is to install VMWare tools (It bugged out on me everytime). So we'll install SSH now using the `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0` command. Bring the sysprep tab up and run it so your VM shuts off when it is done. After fully powering it off set its network to `350-internal` and change CDROM to Host Device. Take snapshot named `Base`
 
-* Power the VM back on and set the Administrator password
+* Power the VM back on and set the Administrator password. Set the static settings for IPv4 (Your initial DNS will be 10.0.17.2 but moves on to 10.0.17.4 once you set your domain up)
+
+![image](https://github.com/user-attachments/assets/a29073c9-72b9-4b5a-91e6-ec6f818ce3f7)
+
+* Head over to Server Manager and select `Manage` then `Add Roles and Features`
+
+![image](https://github.com/user-attachments/assets/3776985e-d1b4-4dd4-bd2a-ca796640efac)
+
+* Select `Role-based or feature-based installation` and select DC1 to install ADDS/DNS with management tools (A prompt for installing the management tools will come up)
+
+![image](https://github.com/user-attachments/assets/0a896303-da9b-4722-bd11-ea3c313d1e86)
+
+* 
 
 
 ## vCenter Installation
