@@ -1,9 +1,46 @@
 ## Add DNS records for new ESXis
 
+* Open up DNS Manager on DC1 and add the A records for nested 1, 2, and 3
+
+![image](https://github.com/user-attachments/assets/8136467d-5786-4d99-affc-94efb8ed829b)
+
 ## Changing ESXi VM Startup
+
+* Browse to your vSphere environment and open your Virtual Machine folder. Right-click on your VMs and select `Autostart` which will show options for `Start Earlier` or `Start Later`. Use these options to get your VM autostart options like this
+
+![image](https://github.com/user-attachments/assets/1ba387b5-9239-44af-b95e-2ba675fab82d)
 
 ## Making ESXi Templates
 
+* Shoutout Natalie for sharing the OVA template with me in Google Drive since the web server was down. I downloaded it from there to my mgmt VM
+
+![image](https://github.com/user-attachments/assets/a8cb97ee-cb2e-4664-96d9-6599ef62c952)
+
+* Browse to your vCenter server, I created a folder for my nested VMs to be located. But right-click and select `Deploy OVF Template...`
+
+![image](https://github.com/user-attachments/assets/928eab25-0a93-4f49-9bb6-e00b980415c0)
+
+* Select `Local file` and find the OVA file in your downloads then click next
+
+![image](https://github.com/user-attachments/assets/cd0a1fca-e300-486c-8bed-8e61a132cc26)
+
+* Rename the VM and select where it will be located
+
+![image](https://github.com/user-attachments/assets/41fb38a4-9a1f-48d1-8245-5e1c5d60cbc1)
+
+* Select the datastore you are storing the VMs on and make sure you have selected the `Thin Provision` option
+
+![image](https://github.com/user-attachments/assets/500fb9a7-b8df-41ef-9f43-ce1576f43568)
+
+* Put it on 350-internal
+
+![image](https://github.com/user-attachments/assets/ea1bf8b2-3ca6-490f-98fe-2b05275e4128)
+
+* Go through and enter the proper configs to each field then select `Finish`
+
+![image](https://github.com/user-attachments/assets/83a2c149-c0f5-4df5-84ca-7842c790409d)
+
+* Repeat this for Nested 2 and 3
 ## Add DHCP to the Network
 
 ## Create a new VM for templating
@@ -11,3 +48,13 @@
 ## Create New VM from Template
 
 ## Deliverables
+
+* Deliverable 1.  Provide a screenshot showing the A records for nested 1-3 similar to the one below.
+
+* Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested ones are virtual)
+
+* Deliverable 3.  Find the Cloning Task in the vCenter Task Console and provide a screenshot of the successful deployment similar to the one below.
+
+* Deliverable 4.  Create another VM and Custom specification for Rocky 8.  
+Deploy the template with a custom IP address.  Provide a screenshot of both the cloning task as seen in Deliverable 3.  As well as a screenshot of the VMs powered on IP address that should match the one entered during New VM Creation.
+
