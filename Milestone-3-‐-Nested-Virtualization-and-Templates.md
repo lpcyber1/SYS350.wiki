@@ -68,6 +68,7 @@
 
 ![image](https://github.com/user-attachments/assets/70e391df-8aae-432c-ad1b-870761498288)
 
+![image](https://github.com/user-attachments/assets/fcf78f4d-afec-4182-af5b-b56b4bc1ac55)
 
 ## Create a new VM for templating
 
