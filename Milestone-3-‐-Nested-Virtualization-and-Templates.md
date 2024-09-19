@@ -54,9 +54,11 @@
 
 * Deliverable 1.  Provide a screenshot showing the A records for nested 1-3 similar to the one below.
 
-![image](https://github.com/user-attachments/assets/5a12deaa-412b-4568-aae1-bf9414034f30)
+![image](https://github.com/user-attachments/assets/33cf005c-b77d-4e18-9aa8-3d05df3a3bec)
 
 * Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested ones are virtual)
+
+![image](https://github.com/user-attachments/assets/5a12deaa-412b-4568-aae1-bf9414034f30)
 
 * Deliverable 3.  Find the Cloning Task in the vCenter Task Console and provide a screenshot of the successful deployment similar to the one below.
 
