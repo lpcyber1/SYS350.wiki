@@ -46,6 +46,29 @@
 
 ## Add DHCP to the Network
 
+* I am adding a DHCP server to my DC1 VM. Open up Server Manager and click `Add Roles and Features`. Then click next and next then select `DHCP Server` as shown below. Make sure to include management tools
+
+![image](https://github.com/user-attachments/assets/004e55b2-f6cc-4b18-91db-cb418c593993)
+
+* You will get an alert for post installment configuration, click on this. It will ask you about what user to use for authentication so we will use our domain admin account
+
+![image](https://github.com/user-attachments/assets/a1571303-a575-4d65-9089-aa6d377b2596)
+
+* Open up DHCP Manager from Server Manager
+
+![image](https://github.com/user-attachments/assets/2568399b-103e-4ac2-967d-9474522ebf69)
+
+* Right-click `IPv4` and select `New Scope`
+
+![image](https://github.com/user-attachments/assets/1e264a47-97dc-422e-85c5-0cc60d4ff558)
+
+![image](https://github.com/user-attachments/assets/75f63846-faa2-48b4-a15a-1a997a4b520f)
+
+![image](https://github.com/user-attachments/assets/10041fa4-d178-411d-9064-0d1690ff9166)
+
+![image](https://github.com/user-attachments/assets/70e391df-8aae-432c-ad1b-870761498288)
+
+
 ## Create a new VM for templating
 
 ## Create New VM from Template
