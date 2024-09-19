@@ -72,6 +72,16 @@
 
 ## Create a new VM for templating
 
+* Created a new Xubuntu VM to be converted to a template
+
+![image](https://github.com/user-attachments/assets/22b9ceba-1c7a-4109-85d6-08352cd512c0)
+
+* Added a deployer user, moved on to makeing sure perl was installed and running `sudo apt upgrade -y`. Powered off, removed CD-ROM, took snapshot named base. 
+
+* Converted it to a template in vCenter interface by right-clicking on the VM and moving my cursor to the `Clone` and clicking `Clone to Template`
+
+![image](https://github.com/user-attachments/assets/6d0a6a40-8ddf-4b00-9954-965afd4395c6)
+
 ## Create New VM from Template
 
 ## Deliverables
