@@ -41,6 +41,9 @@
 ![image](https://github.com/user-attachments/assets/83a2c149-c0f5-4df5-84ca-7842c790409d)
 
 * Repeat this for Nested 2 and 3
+
+![image](https://github.com/user-attachments/assets/c26619d5-e3e6-4ba0-97b6-b399b524a6fe)
+
 ## Add DHCP to the Network
 
 ## Create a new VM for templating
@@ -50,6 +53,8 @@
 ## Deliverables
 
 * Deliverable 1.  Provide a screenshot showing the A records for nested 1-3 similar to the one below.
+
+![image](https://github.com/user-attachments/assets/5a12deaa-412b-4568-aae1-bf9414034f30)
 
 * Deliverable 2.  Provide a screenshot that shows your 4 hypervisors (the nested ones are virtual)
 
