@@ -82,7 +82,45 @@
 
 ![image](https://github.com/user-attachments/assets/6d0a6a40-8ddf-4b00-9954-965afd4395c6)
 
+![image](https://github.com/user-attachments/assets/52c0426f-779c-401f-b574-b84f8f53f5d8)
+
 ## Create New VM from Template
+
+* Added the VM Customization Specification 
+
+![image](https://github.com/user-attachments/assets/59b1d5c7-9f2a-48bb-a1a5-3559e4758e2d)
+
+![image](https://github.com/user-attachments/assets/38430a41-8e02-415b-b283-edf6b2e44484)
+
+* Created the new VM by right-clicking on the template, and selecting `New VM from this Template`
+
+![image](https://github.com/user-attachments/assets/1e0db2e9-6011-4389-8330-8772df1b7867)
+
+* Named it xubuntu-template-test, put it datastore1, selected the option `Customize the operating system`
+
+![image](https://github.com/user-attachments/assets/e9aa947d-1f20-499d-b56b-d9527df9a7e2)
+
+* Selected `Xubuntu-Specifications` that I had just created
+
+![image](https://github.com/user-attachments/assets/fd369cc0-cce7-4f9a-a1c1-24d4c6c785bb)
+
+* Continued and selected `Finish` at the end and waited for it to be cloned
+
+![image](https://github.com/user-attachments/assets/a581eb70-a630-4716-bf03-346392df18ef)
+
+## Creating a template for Rocky
+
+* Creating base VM
+
+![image](https://github.com/user-attachments/assets/8c45c658-be67-4991-99f8-d2c05747d6e9)
+
+* Creating deployer acct, running `sudo yum upgrade -y`
+
+![image](https://github.com/user-attachments/assets/e666df01-0b67-4505-817a-1615ec306d79)
+
+* Installed VM-Tools and perl
+
+
 
 ## Deliverables
 
@@ -96,6 +134,9 @@
 
 * Deliverable 3.  Find the Cloning Task in the vCenter Task Console and provide a screenshot of the successful deployment similar to the one below.
 
+![image](https://github.com/user-attachments/assets/3b5bc9c9-cf5d-453e-bfda-abd2933783c6)
+
 * Deliverable 4.  Create another VM and Custom specification for Rocky 8.  
 Deploy the template with a custom IP address.  Provide a screenshot of both the cloning task as seen in Deliverable 3.  As well as a screenshot of the VMs powered on IP address that should match the one entered during New VM Creation.
+
 
