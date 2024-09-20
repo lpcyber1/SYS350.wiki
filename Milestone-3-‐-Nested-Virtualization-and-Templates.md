@@ -118,9 +118,23 @@
 
 ![image](https://github.com/user-attachments/assets/e666df01-0b67-4505-817a-1615ec306d79)
 
-* Installed VM-Tools and perl
+* Installed [VM-Tools](https://docs.rockylinux.org/guides/virtualization/vmware_tools/) and perl. Shutdown, remove cdrom, took snapshot for Base. Cloned to template
 
+![image](https://github.com/user-attachments/assets/54d9e744-ce2f-4ce1-8451-70a4497bdf75)
 
+* Created `Rocky8-Specification`
+
+![image](https://github.com/user-attachments/assets/ae4416cd-e360-41e8-bf86-57365e3f521e)
+
+![image](https://github.com/user-attachments/assets/4fd384bc-06e0-4f4d-b6f3-469f59c292a2)
+
+![image](https://github.com/user-attachments/assets/58849953-fe8f-4874-85ea-d22c0fececdb)
+
+* Created a new VM from the template using the specification
+
+![image](https://github.com/user-attachments/assets/5004d487-490e-4ffc-9d65-4cc08faa0990)
+
+![image](https://github.com/user-attachments/assets/a963760e-72e9-4b47-902e-706b1495bd12)
 
 ## Deliverables
 
@@ -138,5 +152,9 @@
 
 * Deliverable 4.  Create another VM and Custom specification for Rocky 8.  
 Deploy the template with a custom IP address.  Provide a screenshot of both the cloning task as seen in Deliverable 3.  As well as a screenshot of the VMs powered on IP address that should match the one entered during New VM Creation.
+
+![image](https://github.com/user-attachments/assets/c3db836e-579d-4c92-9c06-2fefc2d8bad6)
+
+![image](https://github.com/user-attachments/assets/30ca63dd-7e2e-4f28-93a0-3460fefbcd41)
 
 
