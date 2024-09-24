@@ -1,4 +1,25 @@
 ## pyvmomi Install
+* `sudo apt update` then `sudo apt upgrade -y`
+* `sudo apt install python3-pip`
+* `pip3 install wheel`
+* `pip3 install pyvmomi`
+* `pip3 install pyvim`
+* `sudo snap install code --classic
+
+## Github Setup
+* `sudo apt install git -y`
+* Open Visual Studio Code and browse to `Source Control`  
+* A menu will open about files but at the top select the 3 dots and the `Clone` option
+
+![image](https://github.com/user-attachments/assets/294ffa67-9ce4-4ac0-ba43-8435cb252360)
+
+* Your web browser will automatically open to sign in and authenticate to github. Select `Clone from GitHub` and your repositories will appear
+
+![image](https://github.com/user-attachments/assets/69e6aec5-62cf-4dbf-9b8a-e32c0cf35974)
+
+* Next I selected my SYS350 repository and decided to store it in my users home directory
+
+![image](https://github.com/user-attachments/assets/32e2c31a-3069-49be-b360-e64c0f4673ec)
 
 ## Deliverables
 Deliverable 1.  Figure out how to clone your course git repository.  Open the base directory in visual studio code(1), and cover in your video demo with a view similar to the screenshot below that shows a terminal with your mgmt1 IP address(2)
