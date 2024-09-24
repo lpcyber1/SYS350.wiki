@@ -3,6 +3,8 @@
 ## Deliverables
 Deliverable 1.  Figure out how to clone your course git repository.  Open the base directory in visual studio code(1), and cover in your video demo with a view similar to the screenshot below that shows a terminal with your mgmt1 IP address(2)
 
+![image](https://github.com/user-attachments/assets/0ad5e5b9-e406-49d1-9fdd-e98332ba0e6d)
+
 Deliverable 2.  Demo  your own interactive session with vcenter via pyvmomi.  Print out an element of the aboutInfo object.  Similar to the one below.
 
 Deliverable 3.  Provide a link to a short video hosted on google drive or panopto that clearly demonstrates that you've met the following requirements.  
