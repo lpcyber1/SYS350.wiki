@@ -5,3 +5,5 @@ Welcome to the SYS350 wiki!
 [Milestone 2 - AD, vCenter, and SSO](https://github.com/lpcyber1/SYS350/wiki/Milestone-2-%E2%80%90-AD,-vCenter,-and-SSO)
 
 [Milestone 3 - Nested Virtualization and Templates](https://github.com/lpcyber1/SYS350/wiki/Milestone-3-%E2%80%90-Nested-Virtualization-and-Templates)
+
+[Milestone 4.1 - Automation with pyvmomi](https://github.com/lpcyber1/SYS350/wiki/Milestone-4.1-%E2%80%90-Automation-with-pyvmomi)
