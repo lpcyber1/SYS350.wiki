@@ -7,6 +7,8 @@ Deliverable 1.  Figure out how to clone your course git repository.  Open the ba
 
 Deliverable 2.  Demo  your own interactive session with vcenter via pyvmomi.  Print out an element of the aboutInfo object.  Similar to the one below.
 
+![image](https://github.com/user-attachments/assets/4328549f-1869-4d0d-bb4d-3ecc391bbae8)
+
 Deliverable 3.  Provide a link to a short video hosted on google drive or panopto that clearly demonstrates that you've met the following requirements.  
 Ensure you share this video with your instructor. Your video must be captured at 1080p or better and must have voice. Talk through the demonstration of all deliverables/requirements and your python program.  Provide a very brief walkthrough of the python code you wrote in the execution of this milestone, explain what the code is doing. See demo video in resources at the top of this document
 
