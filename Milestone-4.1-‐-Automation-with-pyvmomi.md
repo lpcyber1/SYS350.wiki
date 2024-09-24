@@ -4,7 +4,7 @@
 * `pip3 install wheel`
 * `pip3 install pyvmomi`
 * `pip3 install pyvim`
-* `sudo snap install code --classic
+* `sudo snap install code --classic`
 
 ## Github Setup
 * `sudo apt install git -y`
