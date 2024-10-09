@@ -51,9 +51,9 @@ Deliverable 4:  Tech Journaling - Technical (Demo)
 Briefly demonstrate your documentation and code for this milestone. The demo provided allows us to easily navigate your journal's technical components. The journal is easy to read, there are screenshots where appropriate and formatted commands when it would be useful to copy paste. You link to repository content rather than formatting lengthy commands in markdown. Content that is suitable to multiple courses should be elevated and linked to rather than hidden in your course specific wiki.
 
 * [Code Link](https://github.com/lpcyber1/SYS350/tree/main)
-* 
+* [Demo Video](https://drive.google.com/file/d/13CqmmWb7o2ZXfLpFo9tkREe-VWhDbFnx/view?usp=drive_link)
 
 Deliverable 5:  Tech Journaling - Reflection (Demo)
 You discuss the task in general terms and you highlight where you went off course, where you burned time and any breakthroughs you had.
 
-*
+* The biggest breakthrough I had for this one was figuring out how to pull the variables from my json file that I was importing. As one of the deliverables was making sure to do that when initiating the connection so that was a top priority for me. Another breakthrough I had was trying to get my vm search function working properly. For awhile it was broken until I realized the reason I was getting traceback errors was that I needed to connect to vcenter before doing anything else
