@@ -7,3 +7,5 @@ Welcome to the SYS350 wiki!
 [Milestone 3 - Nested Virtualization and Templates](https://github.com/lpcyber1/SYS350/wiki/Milestone-3-%E2%80%90-Nested-Virtualization-and-Templates)
 
 [Milestone 4 - Automation with pyvmomi](https://github.com/lpcyber1/SYS350/wiki/Milestone-4-%E2%80%90-Automation-with-pyvmomi)
+
+[Milestone 5.1 - More Automation with pyvmomi](https://github.com/lpcyber1/SYS350/wiki/Milestone-5.1-%E2%80%90-More-Automation-with-pyvmomi)
