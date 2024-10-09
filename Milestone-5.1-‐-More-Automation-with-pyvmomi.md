@@ -4,4 +4,4 @@ Deliverable 1. Provide a Demonstration of your Six functions similar to the inst
 
 Deliverable 2: Link to your pyvmomi code in your Tech Journal
 
-* 
+* [Code](https://github.com/lpcyber1/SYS350/blob/main/VMProvisioning.py)
