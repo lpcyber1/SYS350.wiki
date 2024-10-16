@@ -1,20 +1,76 @@
 ## Task 1: NFS File Share on Host
+* To add a NFS File share to my vcenter environment, right click your datacenter and hover over storage to select `New Datastore`
+
+![image](https://github.com/user-attachments/assets/f8ae6e2a-4299-4a97-967b-9e1ad3ffa742)
+
+* Select NFS
+
+![image](https://github.com/user-attachments/assets/9d1066a9-bc66-4e7d-a710-0358177cd25f)
+
+* Select version 4.1
+
+![image](https://github.com/user-attachments/assets/56e06281-136a-4794-bdb2-c84b28a7aaa5)
+
+* Enter the name, IP, and filepath for the share
+
+![image](https://github.com/user-attachments/assets/ea7735aa-f7d1-40b7-91ed-38fc0161b225)
+
+* No authentication
+
+![image](https://github.com/user-attachments/assets/fe81dbd4-8508-4148-846e-4a3ac776c81c)
+
+* I already mounted the share, so you would select to add it to your super micro server and hit complete to finish
+
+![image](https://github.com/user-attachments/assets/4e8ba69a-db94-4d6d-aab7-82c43036a568)
+
+* To add a file, I opened a terminal and wrote `echo "Liam Pauls file" >> Super27.txt` then went back to vcenter and clicked `upload file`
+
+![image](https://github.com/user-attachments/assets/b3e21141-7cc5-47bc-baf0-ab0616ac777a)
+
+* If it fails, make sure to add your vcenters root certificates to your browser and try again
+
+![image](https://github.com/user-attachments/assets/4219eedf-1d99-46cf-8896-47f8fcb4f5d2)
+
+![image](https://github.com/user-attachments/assets/edd20461-88e6-4ec0-a1c3-fe30a9576d5c)
 
 ## Task 2: Another NFS Datastore for VMs
+* Repeated the steps I showed before and made another NFS datastore 
 
-Part 2: Roles
+![image](https://github.com/user-attachments/assets/ddf24d4b-ba36-4550-b677-c64d9938f43c)
 
+## Part 2: Roles
+* Created a VM folder for rbac by right clicking my datacenter and hovering over New Folder to select New VM adnd Template Folder
 
+![image](https://github.com/user-attachments/assets/f2f7175b-467b-44ca-96af-c2e8612db131)
 
+![image](https://github.com/user-attachments/assets/15292fee-07a5-479c-80eb-efa88b896518)
+
+* 
 ## Deliverables
 * Deliverable 1.  Provide a screenshot similar to the one below that shows the NFS properties of your NFS share.
+
+![image](https://github.com/user-attachments/assets/9911bb2b-0a19-46df-9b55-ff216454693d)
+
 * Deliverable 2.  Provide a screenshot similar to the one below that shows the uploaded file in your NFS share.
+
+![image](https://github.com/user-attachments/assets/66c2c4db-1ba3-46ee-b252-034934128ce4)
+
 * Deliverable 3 Take a screenshot similar to the one above showing the second NFS Datastore
+
+
 * Deliverable 3.5: Take a screenshot of your new VM like the one below
+
+
 * Deliverable 4  Login as alice and demonstrate you are limited to the VM placed in the alice folder.  Provide a screenshot similar to the one below.
+
+
 * Deliverable 5.  Provide a screenshot demonstrating that Bob's Take snapshot option is grayed out.
+
+
 * Deliverable 6.  Ok, we've decided that the Virtual Machine console user role has far too much power.  Figure out how to clone the role, name it something like "Virtual Machine console no power user".  Edit this cloned role such that those assigned that role will not be able to perform power operations.  Change the permissions for share-vms so that the restricted user group gets your new limited role.  Provide a screenshot of Charlie's VM with the PowerOn, Off actions disabled.
 
+
 * Deliverable 7.  Provide a link to your tech journal that details how you created a new NFS datastore and how Permissions are applied to folders (and objects) in vSphere.
+
 
 * Deliverable 8.  Cover any issue you had in the completion of the lab.  Consider the security implications for NFS (version 3 in particular).
