@@ -1,3 +1,8 @@
+## Task 1: NFS File Share on Host
+
+## Task 2: Another NFS Datastore for VMs
+
+Part 2: Roles
 
 
 
