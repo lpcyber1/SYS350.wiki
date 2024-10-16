@@ -36,7 +36,14 @@
 ## Task 2: Another NFS Datastore for VMs
 * Repeated the steps I showed before and made another NFS datastore 
 
-![image](https://github.com/user-attachments/assets/ddf24d4b-ba36-4550-b677-c64d9938f43c)
+![image](https://github.com/user-attachments/assets/3a732a39-d90e-4a18-99a6-cb0b6e6cd034)
+
+* Made a new VM from my template
+
+![image](https://github.com/user-attachments/assets/915a707c-394c-4300-a791-7202ea6b8d8b)
+
+![image](https://github.com/user-attachments/assets/1eea4303-ad0c-4a6f-8ec0-4f8eebee318c)
+
 
 ## Part 2: Roles
 * Created a VM folder for rbac by right clicking my datacenter and hovering over New Folder to select New VM adnd Template Folder
@@ -67,6 +74,7 @@
 
 * Deliverable 3 Take a screenshot similar to the one above showing the second NFS Datastore
 
+![image](https://github.com/user-attachments/assets/17f4433d-7367-48dc-adce-123982bbe68f)
 
 * Deliverable 3.5: Take a screenshot of your new VM like the one below
 
