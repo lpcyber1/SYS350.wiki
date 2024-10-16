@@ -45,7 +45,17 @@
 
 ![image](https://github.com/user-attachments/assets/15292fee-07a5-479c-80eb-efa88b896518)
 
-* 
+* Hopped on my DC and created the proper user accounts, then made the groups and added users to respective groups
+
+![image](https://github.com/user-attachments/assets/ae15b188-79ba-4835-aa09-9bb328ba8499)
+
+![image](https://github.com/user-attachments/assets/55763d5a-d990-472a-ac09-d6c7fa2822fc)
+
+* Added permissions to the `alice` folder
+
+![image](https://github.com/user-attachments/assets/de038c3c-a282-429e-a652-c0b1d59b5c47)
+
+
 ## Deliverables
 * Deliverable 1.  Provide a screenshot similar to the one below that shows the NFS properties of your NFS share.
 
@@ -63,6 +73,7 @@
 
 * Deliverable 4  Login as alice and demonstrate you are limited to the VM placed in the alice folder.  Provide a screenshot similar to the one below.
 
+![image](https://github.com/user-attachments/assets/e033932b-34d2-46c3-91c0-8a768fe88169)
 
 * Deliverable 5.  Provide a screenshot demonstrating that Bob's Take snapshot option is grayed out.
 
