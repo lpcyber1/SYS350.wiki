@@ -54,3 +54,5 @@
 ![image](https://github.com/user-attachments/assets/effbd6ad-4b92-49a6-9aff-4da37991785e)
 
 ## Video
+
+[Milestone 7 Video](https://drive.google.com/file/d/1SBaIybd0ceAFEjxSyM7L6gtu1TkrNLpd/view?usp=sharing)
