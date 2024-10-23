@@ -5,7 +5,7 @@
 
 ![image](https://github.com/user-attachments/assets/b023b8dd-bb84-44ec-b19e-c6f1baeb0a42)
 
-* Set the gateway addresses of my MGMT (172.16.0.2/24) and DMZ (192.168.0.2/24) networks 
+* Set the gateway addresses of my MGMT (10.0.19.2/24) and DMZ (10.0.18.2/24) networks 
 
 ![image](https://github.com/user-attachments/assets/0a597d32-07e1-46e7-833b-d2d939f4845e)
 
@@ -23,11 +23,4 @@
 ### Users/Roles
 
 ## Deliverables/Tests
-
-### Networks
-
-### Firewall settings
-
-### Roles/Permissions
-
 ### Video
