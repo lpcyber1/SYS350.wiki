@@ -13,6 +13,11 @@
 
 ![image](https://github.com/user-attachments/assets/c40de406-73c5-4267-9dbb-67d9af4b72ec)
 
+* Then I set up chrome remote desktop 
+
+![image](https://github.com/user-attachments/assets/8529172e-b27f-4616-90f4-f1819717de22)
+
+* 
 ## Task 4: Install OpenStack
 
 ## Task 5: Accessing OpenStack
