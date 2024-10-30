@@ -48,3 +48,4 @@
 
 ### Deliverable 3.  Tech Journal - Basic Documentation: Make sure to clearly document your Basic OpenStack Server Network Information and the commands that you used to install OpenStack.
 
+https://github.com/lpcyber1/SYS350/wiki/Milestone-8-OpenStack-Deploy
