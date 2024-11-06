@@ -111,6 +111,9 @@
 ![image](https://github.com/user-attachments/assets/aa65ac78-adbb-4d5d-a641-7784f276a01a)
 
 ## Templates 
+### Manage images
+
+### Manage flavors
 
 ## Identities
 
