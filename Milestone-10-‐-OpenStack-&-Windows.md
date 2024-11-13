@@ -5,7 +5,7 @@
 ![image](https://github.com/user-attachments/assets/16b7f3b3-7b50-4b03-b936-18b29b817ae9)
 
 ### Dependencies and KVM
-* Ran `apt upgrade then installed dependencies/KVM with apt 
+* Ran `apt upgrade` then installed dependencies/KVM with apt 
 
 ![image](https://github.com/user-attachments/assets/0a1bef22-d161-49ce-9462-99828f2011ff)
 
@@ -31,7 +31,7 @@
 
 ![image](https://github.com/user-attachments/assets/8f3a9287-f6d7-441f-a51a-f8e09d7c191c)
 
-* Selected `Local install media (ISO image or CDROM)
+* Selected `Local install media (ISO image or CDROM)`
 
 ![image](https://github.com/user-attachments/assets/38f43250-4b00-4154-9d38-c275ac5c9f6c)
 
