@@ -85,6 +85,8 @@
 
 * Ran Sysprep through it after waiting for updates to install
 
+![image](https://github.com/user-attachments/assets/535d375d-cdcc-4412-9075-476e1015db09)
+
 ### Image Import into Openstack
 
 ### Launching a new instance from the image
