@@ -79,7 +79,12 @@
 
 ![image](https://github.com/user-attachments/assets/7fbffb44-9387-4eb2-b645-f5af2b5693db)
 
-* 
+* Downloaded the Cloudbase-Init Setup and ran it
+
+![image](https://github.com/user-attachments/assets/e7612470-3f41-489c-8ac6-93a069e3cf5c)
+
+* Ran Sysprep through it after waiting for updates to install
+
 ### Image Import into Openstack
 
 ### Launching a new instance from the image
