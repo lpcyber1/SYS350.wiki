@@ -1,18 +1,94 @@
 ## Documentation
 ### Prerequisite
+* Enable IP Forwarding and uncomment the line `net.ipv4.ip_forward = 1` in `/etc/sysctl.conf`
+
+![image](https://github.com/user-attachments/assets/16b7f3b3-7b50-4b03-b936-18b29b817ae9)
 
 ### Dependencies and KVM
+* Ran `apt upgrade then installed dependencies/KVM with apt 
+
+![image](https://github.com/user-attachments/assets/0a1bef22-d161-49ce-9462-99828f2011ff)
+
+* Checked if `libvirtd` is valid
+
+![image](https://github.com/user-attachments/assets/6b2a0972-253c-4832-99fe-3ea5f0a9f731)
+
+* Added my user to the `libvirt` group
+
+![image](https://github.com/user-attachments/assets/740d1027-6cf9-4076-a6b6-9d4b775545c5)
 
 ### Image Creation
+* Downloaded the VirtIO iso and Win Server 2019 iso from class website
+
+![image](https://github.com/user-attachments/assets/24b73577-a751-4192-8372-6e6bb25341dd)
+
+* Moved them to `/var/lib/libvirt/images`
+
+![image](https://github.com/user-attachments/assets/198a7b17-2fbb-4baa-ada7-c421661a5268)
 
 ### Building the base image
+* Clicked `file` then `New Virtual Machine`
 
+![image](https://github.com/user-attachments/assets/8f3a9287-f6d7-441f-a51a-f8e09d7c191c)
+
+* Selected `Local install media (ISO image or CDROM)
+
+![image](https://github.com/user-attachments/assets/38f43250-4b00-4154-9d38-c275ac5c9f6c)
+
+* Selected the Win Server 2019 iso and update the os I am install to reflect it
+
+![image](https://github.com/user-attachments/assets/1565ffa8-bdbf-4011-8a3e-014bf67402bb)
+
+* Set Memory and CPU
+
+![image](https://github.com/user-attachments/assets/3412b4a5-bdd6-4954-8a9d-5e70c3ff3dc4)
+
+* Set storage
+
+![image](https://github.com/user-attachments/assets/41f386e3-a378-4d99-94c1-fecf7760d2ce)
+
+![image](https://github.com/user-attachments/assets/43775d4a-1b07-49b9-836d-46dda08a7008)
+
+* Added another SATA CDROM for virtio-win
+
+![image](https://github.com/user-attachments/assets/c738cd03-b678-4f59-b3cd-a864d43fb1b7)
+
+![image](https://github.com/user-attachments/assets/ff539dc7-0f56-429c-90e4-ad3fdfc8f115)
+
+* Installed Windows with the following options
+
+![image](https://github.com/user-attachments/assets/b44dda0a-3a82-44c5-b03c-77e23c77ff70)
+
+![image](https://github.com/user-attachments/assets/83f99008-85e2-4b81-8b10-ee101cb9e318)
+
+![image](https://github.com/user-attachments/assets/a08a6305-35fb-4528-848f-79b74148b963)
+
+* My install at the moment looks like it is in the clear. Set updates to manual, time zone to est, and updated OS
+
+![image](https://github.com/user-attachments/assets/6f6cfff0-98c7-4ad5-a8be-cc9e3fd74094)
+
+* Ran the Virtio Driver install setup
+
+![image](https://github.com/user-attachments/assets/0fb42e0e-dbb3-4696-a2d9-0b77f1f78811)
+
+* Ran QEMU guest agent setup too
+
+![image](https://github.com/user-attachments/assets/48df8654-c73f-4957-abc9-dcbf58fe475c)
+
+* Used `wget` to install chrome from class web server
+
+![image](https://github.com/user-attachments/assets/7fbffb44-9387-4eb2-b645-f5af2b5693db)
+
+* 
 ### Image Import into Openstack
 
 ### Launching a new instance from the image
 
 ## Deliverables
 ## Deliverable 1.  Provide a screenshot showing your running KVM. Show it with some proof you are on your super.
+
+
+![image](https://github.com/user-attachments/assets/0e6aa0e5-add8-4e69-91b8-7044d6a018df)
 
 ## Deliverable 2.  Provide a screenshot similar to the one below that shows:
 * Instance page with sys350 Server 19 instance Active
