@@ -17,3 +17,5 @@
 ## [Milestone 8 OpenStack Deploy](https://github.com/lpcyber1/SYS350/wiki/Milestone-8-OpenStack-Deploy)
 
 ## [Milestone 9 - Openstack Tutorials](https://github.com/lpcyber1/SYS350/wiki/Milestone-9-%E2%80%90-Openstack-Tutorials)
+
+## [Milestone 10 - Openstack & Windows](https://github.com/lpcyber1/SYS350/wiki/Milestone-10-%E2%80%90-OpenStack-&-Windows)
