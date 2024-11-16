@@ -88,8 +88,42 @@
 ![image](https://github.com/user-attachments/assets/535d375d-cdcc-4412-9075-476e1015db09)
 
 ### Image Import into Openstack
+* Created floating IP for instance
+
+![image](https://github.com/user-attachments/assets/bb4474f7-22c1-48b1-afe4-893360b8bf36)
+
+* Copied file over to my home directory and ran two commands to change ownership 
+
+![image](https://github.com/user-attachments/assets/bd390f2e-7e6e-42f8-be94-58d04f90e7ec)
+
+![image](https://github.com/user-attachments/assets/4323bcef-83c2-4f5e-975e-f850aec1c8d0)
+
+![image](https://github.com/user-attachments/assets/4db98d78-5e66-4007-9928-a04702844f73)
+
+* Created the image in openstack 
+
+![image](https://github.com/user-attachments/assets/784e0d86-be82-442a-9ec2-44b9de5d8f5d)
 
 ### Launching a new instance from the image
+*  Created new flavor
+
+![image](https://github.com/user-attachments/assets/49351fe7-e001-4f35-a1bc-b25da41c4ab4)
+
+* Launched new image
+
+![image](https://github.com/user-attachments/assets/11a92294-922d-46e5-b085-8729edfb55be)
+
+* Added to security group
+
+![image](https://github.com/user-attachments/assets/2cfd2d86-93c2-4bac-bf7c-48e9efffe079)
+
+* Set floating IP 
+
+![image](https://github.com/user-attachments/assets/bbd0d8e3-39ff-421e-bd97-04fef986e13e)
+
+* Accessed console
+
+![image](https://github.com/user-attachments/assets/b1539764-d225-4b88-9ed0-595a476f16f8)
 
 ## Deliverables
 ### Deliverable 1.  Provide a screenshot showing your running KVM. Show it with some proof you are on your super.
@@ -103,8 +137,12 @@
 * Fixed and floating IP address allocated to the instance
 * Terminal open to show you are on your Ubuntu with your name & super’s unique IP
 
+![image](https://github.com/user-attachments/assets/1acb4c68-ce0a-47e9-9d21-8f0439722103)
+
 ### Deliverable 3.  Provide a screenshot similar to the one below that shows:
 Show your instance and floating IP along with successful ping to the floating IP
+
+![image](https://github.com/user-attachments/assets/d9c57f20-3ab6-4f9e-8d6b-7806eabc2210)
 
 ### Deliverable 4.  Provide a big happy screenshot similar to the one below that shows:
 * All Instance details
@@ -116,5 +154,9 @@ Show your instance and floating IP along with successful ping to the floating IP
 *A terminal window on your Ubuntu host (superX) showing:
 * your Freeman IP address
 * a ping to the floating IP of your Server19 instance and a partridge in a pear tree (doesn’t count towards grade)
+
+![image](https://github.com/user-attachments/assets/56757c7e-4c1e-4d8c-90a3-adf005fc08df)
+
+* **I am having a problem pinging and rdp into the instance but the instance still has internet connection. It is probably an error on my part with security groups or network settings.**
 
 ### Deliverable 5.  Tech Journal.  Thoroughly document, screenshot, and describe what you did within your environment to generate and import the image and spawn the windows instance.  Reflect on how this image preparation and deployment compared to a similar one you did on vSphere. Please also provide a summary of the virtual networking being done with OpenStack in your own words and roughly how it works.
