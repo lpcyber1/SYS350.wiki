@@ -19,3 +19,5 @@
 ## [Milestone 9 - Openstack Tutorials](https://github.com/lpcyber1/SYS350/wiki/Milestone-9-%E2%80%90-Openstack-Tutorials)
 
 ## [Milestone 10 - Openstack & Windows](https://github.com/lpcyber1/SYS350/wiki/Milestone-10-%E2%80%90-OpenStack-&-Windows)
+
+## [Milestone 11: Hyper-V](https://github.com/lpcyber1/SYS350/wiki/Milestone-11-%E2%80%90-HyperV)
