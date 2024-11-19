@@ -16,7 +16,9 @@
 
 ![image](https://github.com/user-attachments/assets/a022ac53-05df-4076-b9a5-5c4550c11532)
 
-* 
+* Created the virtual switches for WAN, LAN, and NAT
+
+
 ## Installing Windows Admin Center - ‘WAC’
 
 ## HyperV VMs
