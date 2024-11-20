@@ -16,10 +16,22 @@
 
 ![image](https://github.com/user-attachments/assets/a022ac53-05df-4076-b9a5-5c4550c11532)
 
-* Created the virtual switches for WAN, LAN, and NAT
+* Created the virtual switches for WAN and LAN
 
+![image](https://github.com/user-attachments/assets/24a734cb-71dd-472b-ae5d-01d31ff76b66)
 
 ## Installing Windows Admin Center - ‘WAC’
+* Downloaded the msi from Microsoft
+
+![image](https://github.com/user-attachments/assets/7b5fcd4f-f22e-4d82-a19f-a4999b81c025)
+
+* Ran the msi and set the port as 6516
+
+![image](https://github.com/user-attachments/assets/9a6c753d-51e0-4594-84a4-ef9c0f9e7afc)
+
+* Installed the `Virtual machines and switches` extension in WAC
+
+![image](https://github.com/user-attachments/assets/8b292f3d-f02b-4602-8ae0-2112d7181464)
 
 ## HyperV VMs
 
