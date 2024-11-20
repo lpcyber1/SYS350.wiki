@@ -39,9 +39,14 @@
 
 ### Deliverable 1.  Provide a screenshot similar to the one below.
 
+![image](https://github.com/user-attachments/assets/3652b52e-a648-4676-aa42-dbe110122100)
+
 ### Deliverable 2.  Provide a screenshot similar to the one below that illustrates that you have installed WAC and the extensions.
 
+![image](https://github.com/user-attachments/assets/bf22ffcb-8fc5-4bf3-8113-fdcef9d8618c)
+
 ### Deliverable 3.  Provide a screenshot similar to the one below that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.
+
 
 ### Deliverable 4.  Tech Journal.  Discuss how you
 * How you imported and configured your Windows 11 host.
