@@ -34,6 +34,18 @@
 ![image](https://github.com/user-attachments/assets/8b292f3d-f02b-4602-8ae0-2112d7181464)
 
 ## HyperV VMs
+* Downloaded pfSense and Windows 11 ISOs from class 
+
+![image](https://github.com/user-attachments/assets/9121e0e5-30ea-49f9-8c1f-448eb6bae2b2)
+
+* Created a pfsense VM with the following options
+
+![image](https://github.com/user-attachments/assets/30858793-3502-42cd-9db7-37065903cbd5)
+
+* Added a second network adapter
+
+![image](https://github.com/user-attachments/assets/1040681f-8a45-4589-afa1-55a1163c7fc0)
+
 
 ## Deliverables
 
