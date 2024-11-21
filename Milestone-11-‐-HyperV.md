@@ -50,6 +50,19 @@
 
 ![image](https://github.com/user-attachments/assets/34d478c8-03ca-4429-b6b7-e33098985e13)
 
+* Powered on pfsense VM, went through pfsense install, powered off when asked to reboot or enter shell. Took snapshot then powered back on to be configured
+
+![image](https://github.com/user-attachments/assets/0eaf6e29-bf82-4efb-8f34-fa11495e7eaa)
+
+* Disclaimer, I set my IP adddresses mismatched. So the "WAN" on my pfsense VM is getting my "host" IP 192.168.3.227
+
+![image](https://github.com/user-attachments/assets/cb1c56e9-6cd3-48d6-b4a0-fa02a4d3ba18)
+
+![image](https://github.com/user-attachments/assets/48744199-de0d-4a1e-9a8c-bf3b1de5711b)
+
+* Moved on to configure my Windows VM and finish the pfsense install
+
+
 ## Deliverables
 
 ### Deliverable 1.  Provide a screenshot similar to the one below.
