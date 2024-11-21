@@ -46,6 +46,9 @@
 
 ![image](https://github.com/user-attachments/assets/1040681f-8a45-4589-afa1-55a1163c7fc0)
 
+* Moved on to creating a Windows 11 VM 
+
+![image](https://github.com/user-attachments/assets/34d478c8-03ca-4429-b6b7-e33098985e13)
 
 ## Deliverables
 
