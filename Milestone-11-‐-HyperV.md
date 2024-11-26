@@ -62,6 +62,15 @@
 
 * Moved on to configure my Windows VM and finish the pfsense install
 
+![image](https://github.com/user-attachments/assets/b16af96c-f922-486b-8b44-01c50fe58d4f)
+
+* To bypass signing into a microsoft account in the initial setup, I put my VM into audit mode with `ctrl + alt + f3` and set a static IP initially to finish the pfsense install 
+
+![image](https://github.com/user-attachments/assets/29724917-90c0-4e2f-b24c-f192a7ea368b)
+
+* Created dhcp pool and set domain suffix to search 
+
+![image](https://github.com/user-attachments/assets/1c7a86a2-54d1-4fa6-b60c-84dab01fb1d4)
 
 ## Deliverables
 
@@ -75,6 +84,7 @@
 
 ### Deliverable 3.  Provide a screenshot similar to the one below that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.
 
+![image](https://github.com/user-attachments/assets/73170b77-cc5a-4d4c-adf2-03f0d086c1d1)
 
 ### Deliverable 4.  Tech Journal.  Discuss how you
 * How you imported and configured your Windows 11 host.
@@ -82,3 +92,5 @@
 * Installed WAC
 * Configured Your HyperV Networks (this is not straight forward)
 * How you created and configured your firewall of choice
+
+
