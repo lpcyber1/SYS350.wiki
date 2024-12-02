@@ -19,7 +19,6 @@
 ### Deliverable 6.  switch sonofubuntu to another network
 
 
-### Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu.
-Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.
+### Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu. Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.
 
 ### Reflection
