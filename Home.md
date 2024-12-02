@@ -21,3 +21,5 @@
 ## [Milestone 10 - Openstack & Windows](https://github.com/lpcyber1/SYS350/wiki/Milestone-10-%E2%80%90-OpenStack-&-Windows)
 
 ## [Milestone 11: Hyper-V](https://github.com/lpcyber1/SYS350/wiki/Milestone-11-%E2%80%90-HyperV)
+
+## [Milestone 12 - HyperV - Linked Clones and Automation](https://github.com/lpcyber1/SYS350/wiki/Milestone-12-%E2%80%90-HyperV-%E2%80%90-Linked-Clones-and-Automation)
