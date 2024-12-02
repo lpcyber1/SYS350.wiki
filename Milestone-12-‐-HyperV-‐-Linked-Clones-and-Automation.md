@@ -1,4 +1,6 @@
 ## Parent Disk
+* Downloaded iso from class web server, created VM and ran the base VM sealer script from Devin's github 
+
 
 ## Child Disk
 
