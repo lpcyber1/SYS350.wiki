@@ -69,6 +69,6 @@
 
 ![image](https://github.com/user-attachments/assets/d56fde51-f107-4de2-af2a-fb739eeb6944)
 
-* 
+* [Link to code](https://github.com/lpcyber1/SYS350/blob/main/Clone-VM.ps1)
 ### Reflection
-* 
+* I would say that I like vCenter the most for sure, but Pyvmomi I am not a huge fan of. I liked Powershell the most with how straight forward all of the commands were with the HyperV module. Scripting the creating of a linked clone was also way easier to do. The only part about it that is troubling is creating the differencing disk that the VM will use. 
