@@ -61,5 +61,13 @@
 
 ### Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu. Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.
 
+![image](https://github.com/user-attachments/assets/e7e27479-dd86-449f-ba7f-5263c57004e1)
 
+![image](https://github.com/user-attachments/assets/fc7e6efd-295e-4cf4-b468-349f00e263bd)
+
+![image](https://github.com/user-attachments/assets/3d39ba23-bfa5-4fbd-aa9a-e18c255a51f7)
+
+![image](https://github.com/user-attachments/assets/d56fde51-f107-4de2-af2a-fb739eeb6944)
+
+* 
 ### Reflection
